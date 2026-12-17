@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Sign-in is a browser-only demo account (`src/lib/demo-auth.ts`, `src/hooks/use-auth.tsx`) and inventory is in-memory sample data (`src/hooks/use-inventory.tsx`): the user asked for a prototype with mock data, so there is no backend; pages under `src/routes/_authenticated/` are gated client-side in the layout.
